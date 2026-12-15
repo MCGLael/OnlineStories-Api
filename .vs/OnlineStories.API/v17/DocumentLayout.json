@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "Entities\\Favorite.cs",
               "ToolTip": "C:\\Users\\Micael.DESKTOP-A53SO5K\\source\\repos\\OnlineStories.API\\Entities\\Favorite.cs",
               "RelativeToolTip": "Entities\\Favorite.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T21:22:11.325Z",
               "EditorCaption": ""
@@ -49,9 +49,10 @@
               "RelativeDocumentMoniker": "Entities\\Story.cs",
               "ToolTip": "C:\\Users\\Micael.DESKTOP-A53SO5K\\source\\repos\\OnlineStories.API\\Entities\\Story.cs",
               "RelativeToolTip": "Entities\\Story.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T21:21:53.355Z"
+              "WhenOpened": "2026-12-10T21:21:53.355Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -61,9 +62,10 @@
               "RelativeDocumentMoniker": "Entities\\User.cs",
               "ToolTip": "C:\\Users\\Micael.DESKTOP-A53SO5K\\source\\repos\\OnlineStories.API\\Entities\\User.cs",
               "RelativeToolTip": "Entities\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T21:21:34.197Z"
+              "WhenOpened": "2026-12-10T21:21:34.197Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",

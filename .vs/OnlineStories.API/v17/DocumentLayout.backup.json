@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Micael.DESKTOP-A53SO5K\\source\\repos\\OnlineStories.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Micael.DESKTOP-A53SO5K\\source\\repos\\OnlineStories.API\\Entities\\Favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Entities\\Favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B2BBBFA3-C2F9-4C1D-9C3C-5467E8199A64}|OnlineStories.API.csproj|c:\\users\\micael.desktop-a53so5k\\source\\repos\\onlinestories.api\\entities\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BBBFA3-C2F9-4C1D-9C3C-5467E8199A64}|OnlineStories.API.csproj|solutionrelative:entities\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Micael.DESKTOP-A53SO5K\\source\\repos\\OnlineStories.API\\Entities\\Story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Entities\\Story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B2BBBFA3-C2F9-4C1D-9C3C-5467E8199A64}|OnlineStories.API.csproj|c:\\users\\micael.desktop-a53so5k\\source\\repos\\onlinestories.api\\entities\\story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BBBFA3-C2F9-4C1D-9C3C-5467E8199A64}|OnlineStories.API.csproj|solutionrelative:entities\\story.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Micael.DESKTOP-A53SO5K\\source\\repos\\OnlineStories.API\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B2BBBFA3-C2F9-4C1D-9C3C-5467E8199A64}|OnlineStories.API.csproj|c:\\users\\micael.desktop-a53so5k\\source\\repos\\onlinestories.api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2BBBFA3-C2F9-4C1D-9C3C-5467E8199A64}|OnlineStories.API.csproj|solutionrelative:entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
