@@ -8,10 +8,10 @@
 
         public string Email { get; set; } = string.Empty;
 
-        public string PasswordHash { get; set; } = String.Empty;
+        public string PasswordHash { get; set; } = string.Empty;
 
-        public List<Favorite> Favorites { get; set; } = new List <Favorite>();
+       public ICollection<Favorite> Favorities { get; set; } = new List<Favorite>();
 
-        public List<Story> stories{ get; set; } = new List <Story>();
+        public ICollection<Story> Storie { get; set; } = new List<Story>();
     }
 }
