@@ -10,8 +10,8 @@
 
         public string PasswordHash { get; set; } = string.Empty;
 
-       public ICollection<Favorite> Favorities { get; set; } = new List<Favorite>();
+       public ICollection<Favorite> Favorites { get; set; } = new List<Favorite>();
 
-        public ICollection<Story> Storie { get; set; } = new List<Story>();
+        public ICollection<Story> Stories { get; set; } = new List<Story>();
     }
 }

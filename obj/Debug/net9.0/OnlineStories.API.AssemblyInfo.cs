@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("10799f2c-240d-47cf-9522-a25b2cc4f326")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnlineStories.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7eed4aeab14d4c1d330e064cb5643caf4beb8a5f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5703c66d528d4f88e023e406349c6441833a87f9")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnlineStories.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnlineStories.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

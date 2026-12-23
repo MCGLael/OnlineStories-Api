@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Identity;
+﻿
 using Microsoft.EntityFrameworkCore;
 using OnlineStories.API.Entities;
 
@@ -8,9 +8,9 @@ namespace OnlineStories.API.Data
     {
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
-        public DbSet<User> User => Set<User>();
-        public DbSet<Favorite> Favorite => Set<Favorite>();
-        public DbSet<Story> Story => Set<Story>();
+        public DbSet<User> Users => Set<User>();
+        public DbSet<Favorite> Favorites => Set<Favorite>();
+        public DbSet<Story> Stories => Set<Story>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -32,7 +32,7 @@ namespace OnlineStories.API.Data
                 entity.Property(s => s.Content).IsRequired().HasColumnType("longtext");
 
                 entity.HasOne(s => s.Author)
-                      .WithMany(u => u.Storie)
+                      .WithMany(u => u.Stories)
                       .HasForeignKey(s => s.AuthorId)
                       .OnDelete(DeleteBehavior.Cascade);
 
@@ -42,7 +42,7 @@ namespace OnlineStories.API.Data
                 entity.HasKey(f => new { f.UserId, f.StoryId });
 
                 entity.HasOne(f => f.User)
-                      .WithMany(u => u.Favorities)
+                      .WithMany(u => u.Favorites)
                       .HasForeignKey(f => f.UserId)
                       .OnDelete(DeleteBehavior.Cascade);
 

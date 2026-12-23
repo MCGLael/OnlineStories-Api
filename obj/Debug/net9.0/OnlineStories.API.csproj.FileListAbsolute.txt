@@ -122,10 +122,12 @@ C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\staticwebassets.build.json.cache
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\staticwebassets.development.json
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\OnlineSt.07D8A390.Up2Date
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\OnlineStories.API.dll
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\refint\OnlineStories.API.dll
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\OnlineStories.API.pdb
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\OnlineStories.API.genruntimeconfig.cache
 C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\obj\Debug\net9.0\ref\OnlineStories.API.dll
+C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Micael.DESKTOP-A53SO5K\source\repos\OnlineStories.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
