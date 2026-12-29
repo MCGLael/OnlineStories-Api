@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnlineStories.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5703c66d528d4f88e023e406349c6441833a87f9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e30eec23297f65c0ef6be3668c9341af8d8762f4")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnlineStories.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnlineStories.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
